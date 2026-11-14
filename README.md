@@ -22,8 +22,7 @@
 <p align="center">
   <a href="https://store.steampowered.com/app/105600/Terraria/"><code>Terraria</code></a> &nbsp;·&nbsp;
   <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/"><code>Dwarf Fortress</code></a> &nbsp;·&nbsp;
-  <a href="https://store.steampowered.com/app/427520/Factorio/"><code>Factorio</code></a> &nbsp;·&nbsp;
-  <a href="https://store.steampowered.com/app/413150/Stardew_Valley/"><code>Stardew Valley</code></a>
+  <a href="https://store.steampowered.com/app/427520/Factorio/"><code>Factorio</code></a>
 </p>
 
 ---
