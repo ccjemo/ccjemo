@@ -1,16 +1,16 @@
-<h1 align="center">Hi, I'm Jemo 👋</h1>
+ <h1 align="center">Hi, I'm Jemo 👋</h1>
 
 <p align="center">
   <strong>Solo Indie Game Developer</strong><br>
-  <em>Building the worlds from my imagination with C# and MonoGame.</em>
+  <em>Building the worlds from my imagination with Go and raylib.</em>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dotnet/csharplang" target="_blank">
-    <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <a href="https://go.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   </a>
-  <a href="https://github.com/MonoGame/MonoGame" target="_blank">
-    <img src="https://img.shields.io/badge/MonoGame-7B3FE4?style=for-the-badge" alt="MonoGame" />
+  <a href="https://github.com/raysan5/raylib" target="_blank">
+    <img src="https://img.shields.io/badge/raylib-000000?style=for-the-badge&logo=raylib&logoColor=white" alt="raylib" />
   </a>
   <img src="https://img.shields.io/badge/Indie-FF6B6B?style=for-the-badge" alt="Indie" />
 </p>
