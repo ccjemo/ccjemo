@@ -1,8 +1,8 @@
- <h1 align="center">Hi, I'm Jemo 👋</h1>
+ <h1 align="center">Hi, I'm Jemo, aka C2H2Games 👋</h1>
 
 <p align="center">
   <strong>Solo Indie Game Developer</strong><br>
-  <em>Building the worlds from my imagination with Go and raylib.</em>
+  <em>Building imaginative worlds with Go and raylib.</em>
 </p>
 
 <p align="center">
