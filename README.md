@@ -1,4 +1,4 @@
- <h1 align="center">Hi, I'm Jemo, aka C2H2Games 👋</h1>
+ <h1 align="center">Hi, I'm Jemo👋</h1>
 
 <p align="center">
   <strong>Solo Indie Game Developer</strong><br>
